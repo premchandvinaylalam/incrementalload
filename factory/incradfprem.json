@@ -1,0 +1,9 @@
+{
+	"name": "incradfprem",
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "48733d31-900f-4058-849a-a91957ab03ee",
+		"tenantId": "340082c4-08ff-4a1b-b9c6-15a37011dcd7"
+	}
+}
